@@ -1,6 +1,6 @@
 {
   "userId": 461323235,
-  "bakedAt": "2026-10-19T13:14:38.248Z",
+  "bakedAt": "2026-10-26T13:02:01.247Z",
   "objFile": "avatar.obj",
   "mtlFile": "avatar.mtl",
   "camera": {
@@ -31,18 +31,18 @@
   "textures": [
     "30DAY-b57c30780b01779c79748264ee191cab.png",
     "30DAY-530ce0ec45062f26ba7a047bb77ffb45.png",
-    "30DAY-995e0cf20084fc6dffcb402b6cce9a2a.png",
     "30DAY-dfa12ca5d03606f377945711b9212517.png",
     "30DAY-a56eff78e47120d04c3a323eb48c8472.png",
+    "30DAY-995e0cf20084fc6dffcb402b6cce9a2a.png",
     "30DAY-e9554cc3b83edf447e80db352c763e08.png",
     "30DAY-1537f3053a4f63c26b2214efdd8535e5.png"
   ],
   "bodyColor3s": {
-    "headColor3": "F8F8F8",
-    "torsoColor3": "F8F8F8",
-    "rightArmColor3": "F8F8F8",
-    "leftArmColor3": "F8F8F8",
-    "rightLegColor3": "F8F8F8",
-    "leftLegColor3": "F8F8F8"
+    "headColor3": "f8f8f8",
+    "torsoColor3": "f8f8f8",
+    "rightArmColor3": "f8f8f8",
+    "leftArmColor3": "f8f8f8",
+    "rightLegColor3": "f8f8f8",
+    "leftLegColor3": "f8f8f8"
   }
 }
