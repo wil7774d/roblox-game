@@ -1,17 +1,3 @@
-newmtl Player2Mtl
-Material Color
-Ka 0.972549 0.972549 0.972549
-Kd 0.972549 0.972549 0.972549
-Ks 0.0610227 0.0610227 0.0610227 
-
-d 1
-
-Ns 0
-
-map_Ka 30DAY-995e0cf20084fc6dffcb402b6cce9a2a.png
-map_Kd 30DAY-995e0cf20084fc6dffcb402b6cce9a2a.png
-
-
 newmtl Player1Mtl
 Material Color
 Ka 0.972549 0.972549 0.972549
@@ -37,15 +23,15 @@ d 1
 
 Ns 255
 
-map_Ka 30DAY-e9554cc3b83edf447e80db352c763e08.png
-map_Kd 30DAY-e9554cc3b83edf447e80db352c763e08.png
+map_Ka 30DAY-e5234c92afac778ee912faf12072f0c1.png
+map_Kd 30DAY-e5234c92afac778ee912faf12072f0c1.png
 
 
 map_Bump 30DAY-a56eff78e47120d04c3a323eb48c8472.png
 
-map_Ns 30DAY-dfa12ca5d03606f377945711b9212517.png
+map_Ns 30DAY-dcb53734162204f7ac92a8242fff7c20.png
 
-map_Ke 30DAY-530ce0ec45062f26ba7a047bb77ffb45.png
+map_Ke 30DAY-023a6d046e540a5882c06610d0b0f58a.png
 
 rbx_alphamode overlay
 
@@ -54,6 +40,20 @@ Material Color
 Ka 0.639216 0.635294 0.647059
 Kd 0.639216 0.635294 0.647059
 Ks 0.0401077 0.0398616 0.0405998 
+
+d 1
+
+Ns 0
+
+map_Ka 30DAY-995e0cf20084fc6dffcb402b6cce9a2a.png
+map_Kd 30DAY-995e0cf20084fc6dffcb402b6cce9a2a.png
+
+
+newmtl Player2Mtl
+Material Color
+Ka 0.972549 0.972549 0.972549
+Kd 0.972549 0.972549 0.972549
+Ks 0.0610227 0.0610227 0.0610227 
 
 d 1
 

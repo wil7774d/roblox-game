@@ -1,6 +1,6 @@
 {
   "userId": 461323235,
-  "bakedAt": "2026-11-02T15:51:50.531Z",
+  "bakedAt": "2026-11-09T16:17:50.667Z",
   "objFile": "avatar.obj",
   "mtlFile": "avatar.mtl",
   "camera": {
@@ -30,12 +30,12 @@
   },
   "textures": [
     "30DAY-b57c30780b01779c79748264ee191cab.png",
-    "30DAY-530ce0ec45062f26ba7a047bb77ffb45.png",
-    "30DAY-dfa12ca5d03606f377945711b9212517.png",
+    "30DAY-023a6d046e540a5882c06610d0b0f58a.png",
     "30DAY-a56eff78e47120d04c3a323eb48c8472.png",
-    "30DAY-995e0cf20084fc6dffcb402b6cce9a2a.png",
-    "30DAY-e9554cc3b83edf447e80db352c763e08.png",
-    "30DAY-1537f3053a4f63c26b2214efdd8535e5.png"
+    "30DAY-dcb53734162204f7ac92a8242fff7c20.png",
+    "30DAY-1537f3053a4f63c26b2214efdd8535e5.png",
+    "30DAY-e5234c92afac778ee912faf12072f0c1.png",
+    "30DAY-995e0cf20084fc6dffcb402b6cce9a2a.png"
   ],
   "bodyColor3s": {
     "headColor3": "f8f8f8",
