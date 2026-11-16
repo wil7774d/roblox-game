@@ -12,6 +12,20 @@ map_Ka 30DAY-b57c30780b01779c79748264ee191cab.png
 map_Kd 30DAY-b57c30780b01779c79748264ee191cab.png
 
 
+newmtl Player2Mtl
+Material Color
+Ka 0.972549 0.972549 0.972549
+Kd 0.972549 0.972549 0.972549
+Ks 0.0610227 0.0610227 0.0610227 
+
+d 1
+
+Ns 0
+
+map_Ka 30DAY-995e0cf20084fc6dffcb402b6cce9a2a.png
+map_Kd 30DAY-995e0cf20084fc6dffcb402b6cce9a2a.png
+
+
 newmtl Handle5Mtl
 Material Color
 Ka 0.639216 0.635294 0.647059
@@ -40,20 +54,6 @@ Material Color
 Ka 0.639216 0.635294 0.647059
 Kd 0.639216 0.635294 0.647059
 Ks 0.0401077 0.0398616 0.0405998 
-
-d 1
-
-Ns 0
-
-map_Ka 30DAY-995e0cf20084fc6dffcb402b6cce9a2a.png
-map_Kd 30DAY-995e0cf20084fc6dffcb402b6cce9a2a.png
-
-
-newmtl Player2Mtl
-Material Color
-Ka 0.972549 0.972549 0.972549
-Kd 0.972549 0.972549 0.972549
-Ks 0.0610227 0.0610227 0.0610227 
 
 d 1
 
